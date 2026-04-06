@@ -84,7 +84,7 @@ function Shop() {
                                             }}
                                             className={`block w-full font-black py-4 rounded-sm transition tracking-[0.2em] text-[10px] uppercase shadow-lg shadow-slate-900/10 ${isAdding === product.id ? 'bg-green-600 text-white' : 'bg-slate-900 text-white hover:bg-black'}`}
                                         >
-                                            {isAdding === product.id ? 'Added!' : 'Add to Bag'}
+                                            {isAdding === product.id ? 'Added!' : 'Add to Cart'}
                                         </button>
                                         <Link
                                             to={`/product/${product.id}`}

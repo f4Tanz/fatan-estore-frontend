@@ -27,11 +27,11 @@ function Navbar() {
                 <div className="flex justify-between items-center h-20">
                     <div className="flex items-center gap-8">
                         <Link to="/" className="text-2xl font-black tracking-tighter hover:opacity-90 transition duration-200">
-                            KAL<span className="text-gray-400">STORE</span>
+                            Tidal<span className="text-gray-400">Wave</span>
                         </Link>
                         <div className="hidden md:flex gap-8 text-[10px] font-black uppercase tracking-[0.2em]">
                             <Link to="/" className={`hover:text-white transition ${location.pathname === "/" ? "text-white" : "text-gray-400"}`}>Home</Link>
-                            <Link to="/shop" className={`hover:text-white transition ${location.pathname === "/shop" ? "text-white" : "text-gray-400"}`}>Shop All</Link>
+                            <Link to="/shop" className={`hover:text-white transition ${location.pathname === "/shop" ? "text-white" : "text-gray-400"}`}>View Collection</Link>
 
                             {userRole === "admin" && (
                                 <Link to="/admin" className={`hover:text-white transition ${location.pathname === "/admin" ? "text-white" : "text-gray-400"}`}>
@@ -45,7 +45,7 @@ function Navbar() {
                         {isLoggedIn && (
                             <div className="flex items-center gap-6 mr-4 border-r border-white/10 pr-6">
                                 <Link to="/cart" className="relative text-gray-400 hover:text-white transition group flex items-center gap-2" title="Shopping Bag">
-                                    <span className="text-[10px] font-black uppercase tracking-widest">Bag</span>
+                                    <span className="text-[10px] font-black uppercase tracking-widest">Cart</span>
                                     {cartCount > 0 && (
                                         <span className="bg-white text-gray-900 text-[8px] font-black w-4 h-4 rounded-full flex items-center justify-center">
                                             {cartCount}

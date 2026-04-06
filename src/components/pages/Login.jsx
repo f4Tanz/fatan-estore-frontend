@@ -75,7 +75,7 @@ const Login = () => {
                                 type="email"
                                 value={email}
                                 onChange={(e) => setEmail(e.target.value)}
-                                placeholder="ADMIN@KALSTORE.COM"
+                                placeholder="aesthemanis@gmail.com"
                                 className="w-full px-4 py-4 rounded-sm border border-slate-200 focus:ring-4 focus:ring-slate-500/5 focus:border-slate-900 transition outline-none bg-slate-50/30 text-sm font-medium"
                                 required
                             />

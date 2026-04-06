@@ -116,7 +116,7 @@ function ProductDetail() {
                                 }}
                                 className={`flex-1 font-black py-5 rounded-sm transition text-xs uppercase tracking-[0.3em] ${isAdded ? 'bg-green-600 text-white border-green-600' : 'bg-white text-slate-900 border-2 border-slate-900 hover:bg-slate-50'}`}
                             >
-                                {isAdded ? "ADDED TO BAG!" : "ADD TO BAG"}
+                                {isAdded ? "ADDED TO BAG!" : "ADD TO CART"}
                             </button>
                             <button
                                 onClick={async () => {

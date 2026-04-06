@@ -27,26 +27,26 @@ function Cart() {
         <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto">
                 <div className="flex flex-col md:flex-row justify-between items-center mb-12 gap-8">
-                    <h1 className="text-2xl md:text-3xl font-black text-slate-900 uppercase tracking-[0.2em]">Shopping Bag</h1>
+                    <h1 className="text-2xl md:text-3xl font-black text-slate-900 uppercase tracking-[0.2em]">Cart</h1>
                     {cart?.items?.length > 0 && (
                         <button
                             onClick={clearCart}
                             className="text-[10px] font-bold text-slate-400 hover:text-red-500 transition uppercase tracking-widest"
                         >
-                            EMPTY BAG
+                            EMPTY Cart
                         </button>
                     )}
                 </div>
 
                 {!cart || cart.items.length === 0 ? (
                     <div className="text-center py-20 bg-white rounded-sm border border-slate-100 shadow-sm">
-                        <h2 className="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Your Bag is Empty</h2>
+                        <h2 className="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Your Cart     is Empty</h2>
                         <p className="text-slate-500 mb-8 text-[10px] uppercase tracking-widest">Discover our latest collection today.</p>
                         <button
                             onClick={() => navigate("/shop")}
                             className="inline-block bg-slate-900 text-white px-10 py-4 font-black transition text-xs uppercase tracking-[0.3em] hover:bg-black"
                         >
-                            SHOP COLLECTION
+                            VIEW COLLECTION
                         </button>
                     </div>
                 ) : (

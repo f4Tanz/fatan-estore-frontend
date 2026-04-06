@@ -71,10 +71,10 @@ function Payment() {
 
     const getBankDetails = (methodId) => {
         const banks = {
-            bca: { number: "123-456-7890", owner: "KAL STORE", bank: "BCA" },
-            mandiri: { number: "900-00-1234567-8", owner: "KAL STORE", bank: "MANDIRI" },
-            gopay: { number: "0812-3456-7890", owner: "KAL STORE", bank: "GOPAY" },
-            ovo: { number: "0812-3456-7890", owner: "KAL STORE", bank: "OVO" }
+            bca: { number: "123-456-7890", owner: "aesthemanist", bank: "BCA" },
+            mandiri: { number: "900-00-1234567-8", owner: "aesthemanist", bank: "MANDIRI" },
+            gopay: { number: "0812-8708-7440", owner: "aesthemanist", bank: "GOPAY" },
+            ovo: { number: "0812-3456-7890", owner: "aesthemanist", bank: "OVO" }
         };
         return banks[methodId] || null;
     };
